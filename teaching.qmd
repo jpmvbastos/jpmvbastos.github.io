@@ -16,7 +16,7 @@ listing:
   contents: teaching.yaml
   template: teaching.ejs
   filter-ui: false
-  sort: "date desc"
+  sort: "title"
   sort-ui: false
 - id: previous
   include: 
@@ -42,10 +42,12 @@ page-layout: full
 :::{#current}
 :::
 
+<!-- No scheduled courses right now; uncomment when there are.
 ## Scheduled
 
 :::{#scheduled}
 :::
+-->
 
 ## Previously taught
 
